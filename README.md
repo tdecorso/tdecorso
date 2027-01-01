@@ -1,4 +1,6 @@
-## Hi there 👋
+## Welcome!
+
+You can visit my portfolio [here](https://tdecorso.github.io/portfolio/).
 
 <!--
 **tdecorso/tdecorso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
